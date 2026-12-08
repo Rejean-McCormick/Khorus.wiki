@@ -3,6 +3,7 @@
 **Using Khorus**
 - [Getting Started](Getting-Started)
 - [User Guide](User-Guide)
+- [Practice Transport](Practice-Transport)
 - [Song Formats](Song-Formats)
 - [Troubleshooting](Troubleshooting)
 
@@ -18,3 +19,9 @@
 - [Roadmap](Roadmap)
 - [Licensing](Licensing)
 - [Release Notes](Release-Notes)
+
+**December 2026 updates**
+
+- [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)

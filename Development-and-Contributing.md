@@ -2,10 +2,10 @@
 
 ## Workflow
 
-Read `AGENTS.md`, `docs/README.md`, `docs/18-IMPLEMENTATION-STATUS.md` and the latest section of `docs/20-REMAINING.md` before coding. These define the invariants and the current backlog. Keep large reference repositories outside the active source context.
+Read `AGENTS.md`, `TODO-UPGRADE.md`, `docs/README.md`, `docs/18-IMPLEMENTATION-STATUS.md`, `docs/27-RELEASE-v0.6.4.md` and the latest section of `docs/20-REMAINING.md` before coding. `TODO-UPGRADE.md` is the December 7 handoff; keep it with the main source repository. The latest Windows validation supersedes older pending-browser statements for the eight executed scripts. These define the invariants and the current backlog. Keep large reference repositories outside the active source context.
 
 ```powershell
-npm install
+npm install # fresh checkout only; preserve optional runtimes on existing installations
 npm test
 npm run typecheck
 npm run bench
@@ -22,6 +22,10 @@ Use focused branches and commits, add regression tests for discovered defects, a
 - Keep microphone and recording data local unless the user explicitly chooses to export it.
 - Do not introduce dependencies or copyleft code without reviewing licenses.
 - Never fabricate test, benchmark or validation results.
+
+## Upgrade delivery
+
+Start from the actual current source version, not a reconstructed earlier snapshot. Commit/back up local changes, validate the baseline and choose a focused task from the handoff. Deliver only changed/new source, tests and documentation with a base-version check, SHA-256 manifest, explicit PowerShell 7 validation and a rollback plan. Do not bundle `node_modules`, generated `dist/`, optional installed bundles or private audio. Update the version, service-worker cache where applicable, release notes and backlog. Preserve song revision IDs, score history, repertoire and auxiliary practice memory. For capture changes, test cancellation in every state and never concatenate across an unobserved gap.
 
 ## Pull request guidance
 
