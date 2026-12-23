@@ -1,5 +1,9 @@
 # Testing and benchmarks
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 192 Node tests and fixture smoke reported on 8 December apply to 0.6.4+lyrics.5.local.1, not to the range.1 snapshot. The 179/179 and 189/189 results are likewise historical. Range.1 needs its own evidence; human-voice accuracy, browser acceptance and real private packs remain unqualified unless separately demonstrated. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## 2026-12-08 — local.1 snapshot rerun
 
 `npm test` rebuilt the project and passed **192/192** Node tests, `npm run typecheck` passed, and `python tools/local-packs-server-smoke.py` passed the allowlist, no-store, cross-origin and marker checks using fixtures. These commands ran in an isolated Linux copy; no real private repertoire, human singing or browser smoke was exercised. The Windows results below refer to their original revisions.

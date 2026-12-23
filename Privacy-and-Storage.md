@@ -1,5 +1,9 @@
 # Privacy and storage
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The local education reflection CLI writes a separate JSON candidate from observation and adjustment; it does not access recordings, pitch tracks, profiles, scores or lyrics. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Local repertoire endpoint (local.1)
 
 The server reads explicitly enabled, allowlisted local files and returns them only through its loopback endpoint. Responses use `Cache-Control: no-store` and same-origin resource policy; method, Host, Origin and fetch-site guards reject unauthorized request shapes. This is not user authentication or a production access-control boundary. The browser merges missing packs without replacing installed versions. Turning off discovery leaves already installed copies and backups intact. Keep the private pack directory outside shared/public assets; verify rights before exporting any personal content.

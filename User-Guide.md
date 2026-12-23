@@ -1,5 +1,9 @@
 # User guide
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The vocal-range tab supports free measurement, a three-analysis filter for isolated detections, an unbounded scrolling curve and observed extremes/semitone span. The profile save is explicit and raw audio is not retained by the range contract. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Local Catholic collection (local.1)
 
 An explicitly enabled local server collection can populate missing Catholic repertoires on startup. It does not replace a previously installed or edited pack. The last selected Catholic song is remembered when still available; otherwise startup prefers a song with lyrics, then the first available Catholic song, then the ordinary fallback. Manual installation and removal remain separate. See [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation) for the exact discovery contract.

@@ -1,6 +1,10 @@
 # Release notes
 
-> **December 7, 2026 update:** Current documented release: 0.6.4+lyrics.5; the supplied package manifest declares the local revision `0.6.4+lyrics.5.local.1`. The local.1 snapshot passed 192 Node tests, typecheck and the fixture-based local-pack server smoke in the V10 offline rerun (2026-12-08); real private packs and browser/human use remain unqualified. The 0.6.0 README and older release notes are historical where they describe lyrics or validation. See [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation). Dated evidence below retains its original scope.
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 192 Node tests and fixture smoke reported on 8 December apply to 0.6.4+lyrics.5.local.1, not to the range.1 snapshot. The 179/179 and 189/189 results are likewise historical. Range.1 needs its own evidence; human-voice accuracy, browser acceptance and real private packs remain unqualified unless separately demonstrated. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
+> **December 7, 2026 update:** Historical documented release: 0.6.4+lyrics.5; that package manifest declared the local revision `0.6.4+lyrics.5.local.1`. The local.1 snapshot passed 192 Node tests, typecheck and the fixture-based local-pack server smoke in the V10 offline rerun (2026-12-08); real private packs and browser/human use remain unqualified. The 0.6.0 README and older release notes are historical where they describe lyrics or validation. See [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation). Dated evidence below retains its original scope.
 
 | Version | Main changes | Node tests reported |
 |---|---|---:|

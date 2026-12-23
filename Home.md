@@ -1,6 +1,12 @@
 # Khorus
 
-> **December 7, 2026 snapshot update.** Current documented release: 0.6.4+lyrics.5; the supplied package manifest declares the local revision `0.6.4+lyrics.5.local.1`. The local.1 snapshot passed 192 Node tests, typecheck and the fixture-based local-pack server smoke in the V10 offline rerun (2026-12-08); real private packs and browser/human use remain unqualified. The 0.6.0 README and older release notes are historical where they describe lyrics or validation.
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The current package adds free vocal-range measurement and a separate local educational reflection export; lyrics.5 and local.1 remain historical evidence.
+>
+> **Version/scope: ** 0.6.4+range.1 (declared local package; earlier test baselines historical). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
+> **December 7, 2026 snapshot update.** Historical documented release: 0.6.4+lyrics.5; that earlier package manifest declared the local revision `0.6.4+lyrics.5.local.1`. The local.1 snapshot passed 192 Node tests, typecheck and the fixture-based local-pack server smoke in the V10 offline rerun (2026-12-08); real private packs and browser/human use remain unqualified. The 0.6.0 README and older release notes are historical where they describe lyrics or validation.
 
 - [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation)
 
@@ -19,7 +25,7 @@ Khorus is a local-first singing coach and vocal pitch analysis application for l
 - Practice with local instrumental/original recordings or a synthesized melody; optionally retain backing tracks and singer preferences on the device.
 - Install independent `.khoruspack` repertoires, including the optional Catholic repertoire; approve each melody locally.
 
-**Current baseline: v0.6.4 — Practice Transport (December 7, 2026).** The Windows validation run passed 179/179 Node tests, strict TypeScript checking and all eight integration scripts. This closes the current development cycle, not the full product acceptance process. The UI is French; this wiki is English. Accompanied singing is experimental; the optional OSMD viewer displays the original MusicXML but does not yet highlight its notes. Automatic PDF/MP3 song extraction, scored singing loops and physical vocal accuracy validation remain future work.
+**Historical baseline: v0.6.4 — Practice Transport (December 7, 2026).** The Windows validation run passed 179/179 Node tests, strict TypeScript checking and all eight integration scripts. This closes the current development cycle, not the full product acceptance process. The UI is French; this wiki is English. Accompanied singing is experimental; the optional OSMD viewer displays the original MusicXML but does not yet highlight its notes. Automatic PDF/MP3 song extraction, scored singing loops and physical vocal accuracy validation remain future work.
 
 ## Start here
 

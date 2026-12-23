@@ -1,6 +1,10 @@
 # Roadmap
 
-**Current snapshot: `0.6.4+lyrics.5.local.1`.** The V10 rerun (2026-12-08) passed 192 Node tests, typecheck and the fixture-based local-pack server smoke. Local discovery preserves installed packs; browser and actual private collection qualification remain open. The documented release remains lyrics.5. The earlier v0.6.4 cycle recorded 179/179 Node tests and eight Windows integration scripts passed. The lyrics.5 owner report records 189/189 tests, typecheck and Python smoke-script compilation passed; the actual lyrics browser smoke was blocked by `ERR_BLOCKED_BY_ADMINISTRATOR` and still requires a Windows run. This does not certify human-voice accuracy or public-release readiness. The next versions below are proposed, not scheduled or shipped.
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 192 Node tests and fixture smoke reported on 8 December apply to 0.6.4+lyrics.5.local.1, not to the range.1 snapshot. The 179/179 and 189/189 results are likewise historical. Range.1 needs its own evidence; human-voice accuracy, browser acceptance and real private packs remain unqualified unless separately demonstrated. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
+**Historical test snapshot: `0.6.4+lyrics.5.local.1`.** The V10 rerun (2026-12-08) passed 192 Node tests, typecheck and the fixture-based local-pack server smoke. Local discovery preserves installed packs; browser and actual private collection qualification remain open. The documented release of that checkpoint was lyrics.5. The earlier v0.6.4 cycle recorded 179/179 Node tests and eight Windows integration scripts passed. The lyrics.5 owner report records 189/189 tests, typecheck and Python smoke-script compilation passed; the actual lyrics browser smoke was blocked by `ERR_BLOCKED_BY_ADMINISTRATOR` and still requires a Windows run. This does not certify human-voice accuracy or public-release readiness. The next versions below are proposed, not scheduled or shipped.
 
 ## Delivered and to preserve
 

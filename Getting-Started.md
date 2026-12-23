@@ -1,10 +1,14 @@
 # Getting started
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The vocal-range tab supports free measurement, a three-analysis filter for isolated detections, an unbounded scrolling curve and observed extremes/semitone span. The profile save is explicit and raw audio is not retained by the range contract. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Optional local.1 repertoire discovery
 
 For an already authorized local collection, use the `repertoires-local/` directory or set `KHORUS_LOCAL_PACK_DIR` to its actual private location. Discovery requires the `enabled` marker and accepts only the three filenames described in [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation). Keep the server on loopback; deleting the marker stops discovery, not existing IndexedDB installations. The private repertoire files are not required for ordinary practice. The current local.1 build and 192-test suite have been rerun successfully; do not mistake this for a browser qualification.
 
-> **December 7, 2026 update:** Current documented candidate: 0.6.4+lyrics.5. The 0.6.0 README and older release notes are historical where they describe lyrics or validation. See [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation). Dated evidence below retains its original scope.
+> **December 7, 2026 update:** Historical documented candidate: 0.6.4+lyrics.5. The 0.6.0 README and older release notes are historical where they describe lyrics or validation. See [Lyrics 5 and Local Validation](Lyrics-5-and-Local-Validation). Dated evidence below retains its original scope.
 
 ## Requirements
 
